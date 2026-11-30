@@ -1,0 +1,23 @@
+3 ways to make your TLS post-quantum. A CDN alone is the weakest.
+
+#8 on HackerNews this weekend: Cloudflare Radar showing only 28.7% of origin servers support post-quantum key exchange.
+
+To keep traffic recorded today from being decrypted later:
+
+1. Good: put a CDN that negotiates hybrid key exchange (X25519MLKEM768) in front of your site, but the hop from the CDN to your server can stay classical, or even plain HTTP in Cloudflare's Flexible mode, as one developer pointed out.
+
+2. Better: upgrade your origin to OpenSSL 3.5 or later, which offers the hybrid by default, and check certificates strictly on that hop, but SSH, VPNs and service-to-service calls don't change.
+
+3. Best: hybrid key exchange on TLS, SSH and internal links, which takes an inventory of every encrypted path you run.
+
+My rule: hybrid, never ML-KEM alone. Lattice math is younger than RSA and elliptic curves, and a hybrid holds as long as either half does. Check with the domain lookup on Cloudflare Radar, openssl s_client -groups X25519MLKEM768, or ssh -Q kex on OpenSSH 10.
+
+Which level is your team at?
+
+Repost if this helps someone on your team.
+
+Follow Arthur Silva for practical takes on what engineers are talking about.
+
+Source: Post-quantum encryption adoption by Cloudflare Radar (radar.cloudflare.com).
+
+#cybersecurity #devops #softwareengineering

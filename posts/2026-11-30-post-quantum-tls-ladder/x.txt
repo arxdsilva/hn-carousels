@@ -1,0 +1,16 @@
+STRUCTURE: ladder
+QUOTE TARGET: Cloudflare's or Cloudflare Radar's own post sharing the post-quantum adoption page, if one exists; otherwise post standalone
+IMAGES: slide_02.png, slide_01.png
+
+Post-quantum TLS for your site: good, better, best.
+
+Cloudflare Radar says only 28.7% of origin servers support the new key exchange. Your CDN may do it. Your own server probably doesn't.
+---
+Good: a CDN with hybrid TLS. The hop to your origin may stay classical.
+Better: OpenSSL 3.5+ on the origin. SSH and internal traffic don't change.
+Best: hybrid on TLS, SSH and internal links.
+
+Hybrid, never ML-KEM alone. Lattice math is younger than RSA.
+
+REPLY:
+https://radar.cloudflare.com/post-quantum Full breakdown in the carousel on Instagram/LinkedIn (@arxdsilva).

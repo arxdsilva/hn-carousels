@@ -1,0 +1,23 @@
+STRUCTURE: precondition
+QUOTE TARGET: none, the source is an Ask HN post; post standalone
+
+No support ticket will save an app business that runs on one account.
+
+An iOS developer says an automated sanctions flag suspended theirs 69 days ago. They sent every document Apple asked for that day. Only auto-replies since.
+
+What's your plan B?
+
+REPLY:
+https://news.ycombinator.com/item?id=50697631
+===
+STRUCTURE: proof
+QUOTE TARGET: Joshua Wolk's own post sharing "Claude and I found a dwarf planet candidate", if one exists; otherwise post standalone
+
+Joshua Wolk found a ~590 km dwarf planet candidate in public telescope data.
+
+A Claude model caught a bug in the orbit code. Then 49.5 billion orbits were tested against old images. One hit, in archives from 2013.
+
+The top comment gives the credit to Rubin's public sky data.
+
+REPLY:
+https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate

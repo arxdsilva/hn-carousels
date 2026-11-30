@@ -1,0 +1,26 @@
+{
+  "structure": "ladder",
+  "profile": {
+    "name": "arxdsilva",
+    "handle": "@arxdsilva",
+    "avatar": "assets/avatar.png",
+    "verified": false
+  },
+  "slides": [
+    {
+      "text": "**How to make your site's TLS post-quantum: good, better, best.**\n\nTraffic recorded today can be decrypted once quantum machines get big enough.\n\nYour CDN may already handle it. **Your own server probably doesn't.**",
+      "panel": {
+        "big": "28.7%",
+        "small": "of origins support it, per Cloudflare Radar"
+      }
+    },
+    {
+      "text": "Keep classical crypto in the mix. Lattice math is younger, developers in the discussion warned.\n\n**Which level is your site on? Save this.**",
+      "bullets": [
+        "Good: a CDN with hybrid TLS. The hop to your origin may stay classical.",
+        "Better: OpenSSL 3.5+ on your origin. SSH and internal traffic don't change.",
+        "Best: hybrid on TLS, SSH and internal links. It takes a full inventory."
+      ]
+    }
+  ]
+}
