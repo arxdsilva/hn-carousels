@@ -1,0 +1,7 @@
+Stop re-prompting an image model to fix one label in your diagram.
+
+What do you use to make diagrams for docs and slides?
+
+Source: Code-driven AI illustrations are more useful than images from dedicated image models by Simon Willison (simonwillison.net). Poster: SVG by Gemini 4 Neon, from the same post.
+
+#svg #generativeai #llm #diagrams #developertools

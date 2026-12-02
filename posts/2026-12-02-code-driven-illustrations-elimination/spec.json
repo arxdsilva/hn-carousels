@@ -1,0 +1,23 @@
+{
+  "structure": "elimination",
+  "profile": {
+    "name": "arxdsilva",
+    "handle": "@arxdsilva",
+    "avatar": "assets/avatar.png",
+    "verified": false
+  },
+  "slides": [
+    {
+      "text": "**An image model won't give you an editable diagram. Neither will chatting with one.**\n\nSimon Willison says frontier LLMs now draw better by writing code.\n\n**This poster is an SVG that Gemini 4 Neon wrote.**",
+      "image": "posts/2026-12-02-code-driven-illustrations-elimination/assets/poster-wide.jpg"
+    },
+    {
+      "text": "Three plans, per Simon Willison's write-up.\n\n**Which did you try first? Save this.**",
+      "bullets": [
+        "Bitmap models: details glitch up close, and the lettering isn't a real font.",
+        "Chat image editors: they keep details now, but you can't grab one element.",
+        "Works: ask the LLM for SVG, HTML or a Blender script, then edit the file."
+      ]
+    }
+  ]
+}

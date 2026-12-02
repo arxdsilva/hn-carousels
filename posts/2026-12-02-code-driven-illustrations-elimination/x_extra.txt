@@ -1,0 +1,23 @@
+STRUCTURE: myth
+QUOTE TARGET: Amazon's official post announcing Amazon Ergo, if one exists; otherwise post standalone
+
+Myth: open weights means you can do what you want with the model.
+
+Amazon Ergo is "open-weights", yet its license bans modifying it to get around its safety measures. Developers in the discussion say that isn't open by any definition.
+
+Open enough for you, or not?
+
+REPLY:
+https://www.aboutamazon.com/amazon-ergo
+===
+STRUCTURE: myth
+QUOTE TARGET: Stanislav Zmiev's own post sharing "The Bitter Lesson Ate Your AI Factory", if one exists; otherwise post standalone
+
+Myth: a bigger AI workflow makes the agent better.
+
+Stanislav Zmiev cites runs where a bare agent matched or beat heavy harnesses, and asking for TDD made agents worse. Developers pushed back: reviewers still catch real bugs.
+
+Trim yours or keep it?
+
+REPLY:
+https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/

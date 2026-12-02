@@ -1,0 +1,18 @@
+STRUCTURE: elimination
+QUOTE TARGET: Simon Willison's own post sharing "Code-driven AI illustrations are more useful than images from dedicated image models", if one exists; otherwise post standalone
+IMAGES: slide_02.png, slide_01.png
+
+Image models won't fix your diagrams. Neither will chat edits.
+
+Ask the LLM for code instead. Per Simon Willison at simonwillison.net, frontier LLMs now draw well enough by writing SVG that the output stays editable.
+---
+Plan A, a bitmap image model: details glitch when you zoom in, and the lettering is drawn by the model with no font system behind it.
+---
+Plan B, chat image editors like Nano Banana or ChatGPT Images: they keep details across turns now, but you still can't select one element and move it.
+---
+What works: have the model write SVG, HTML and CSS, or a Blender script. Every element is editable by hand, in Inkscape, or by the model writing more code. Willison still uses image models for photorealism.
+---
+Pushback from a designer in the discussion: editable doesn't mean good. Models need a target they can check, and a code poster can still look like generic AI art.
+
+REPLY:
+https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Full breakdown in the carousel on Instagram/LinkedIn (@arxdsilva).

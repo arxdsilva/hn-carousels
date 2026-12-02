@@ -1,0 +1,28 @@
+Image models won't fix your diagrams. Neither will chat edits.
+
+#7 on HackerNews this week: Simon Willison arguing that LLMs now draw better by writing code than image models do.
+
+If you've re-prompted three times to fix one label, here's why:
+
+1 Bitmap image models
+↳ details glitch when you zoom in, and the lettering is drawn by the model with no real font behind it.
+
+2 Chat image editors like Nano Banana or ChatGPT Images
+↳ they keep details across turns now, but you still can't select one element and move it.
+
+3 Ask the LLM for code: SVG, HTML and CSS, or a Blender script
+↳ works, because every element stays editable in a text editor or in Inkscape. Willison still reaches for image models for photorealism.
+
+One designer in the discussion pushed back: editable doesn't mean good, and models need a target they can check.
+
+My rule: if an image will need a second edit, ask for SVG or HTML. For architecture diagrams, Mermaid or D2 keep it diffable in the repo.
+
+Which did you try first?
+
+Repost if this helps someone on your team.
+
+Follow Arthur Silva for practical takes on what engineers are talking about.
+
+Source: Code-driven AI illustrations are more useful than images from dedicated image models by Simon Willison (simonwillison.net). Poster: SVG by Gemini 4 Neon, from the same post.
+
+#generativeai #softwareengineering #diagrams
