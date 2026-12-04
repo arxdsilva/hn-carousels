@@ -1,0 +1,7 @@
+If a reviewer has ever torn your PR apart, you know this one is wrong.
+
+Does your job dodge embarrassment, or hand you some every week?
+
+Source: Avoiding embarrassment is getting expensive by Tornike Onoprishvili (tornikeo.com).
+
+#softwareengineering #careers #codereview #developers

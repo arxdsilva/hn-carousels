@@ -1,0 +1,14 @@
+STRUCTURE: myth
+QUOTE TARGET: Tornike Onoprishvili's own post sharing "Avoiding embarrassment is getting expensive", if one exists; otherwise post standalone
+IMAGES: none if quoting; slide_01.png if posting standalone
+
+Myth: engineers rarely risk looking stupid at work.
+
+Tornike Onoprishvili says desk work let smart people skip embarrassment. Developers answered with rejected PRs, interview grinds and outage reports to management.
+
+Dodge it or face it weekly?
+---
+Fair point though: an interview is one bad day. Sales is every day.
+
+REPLY:
+The post: https://tornikeo.com/avoiding-embarrassment/ Full breakdown in the carousel on Instagram/LinkedIn (@arxdsilva).

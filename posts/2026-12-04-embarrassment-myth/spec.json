@@ -1,0 +1,23 @@
+{
+  "structure": "myth",
+  "profile": {
+    "name": "arxdsilva",
+    "handle": "@arxdsilva",
+    "avatar": "assets/avatar.png",
+    "verified": false
+  },
+  "slides": [
+    {
+      "text": "**Myth: engineers rarely risk looking stupid at work.**\n\nTornike Onoprishvili says desk work let smart people dodge embarrassment.\n\nCode review, interviews and **outage write-ups** say otherwise.",
+      "image": "posts/2026-12-04-embarrassment-myth/assets/article-crop.jpg"
+    },
+    {
+      "text": "My rule: get used to being wrong in front of peers early.\n\n**Dodge it or face it every week? Pick a side, then save this.**",
+      "bullets": [
+        "Developers listed it: rejected PRs, interviews, outage reports.",
+        "One engineer ranks handling rejection a top career predictor.",
+        "Counterpoint: an interview is one bad day. Sales is every day."
+      ]
+    }
+  ]
+}

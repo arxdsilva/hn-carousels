@@ -1,0 +1,19 @@
+Myth: a desk job spares engineers embarrassment. Then a reviewer rejects your pull request.
+
+#4 on HackerNews this week: Tornike Onoprishvili arguing that desk jobs let smart people avoid embarrassment, and that AI makes that trade expensive.
+
+Developers in the discussion didn't recognize the job he described. They listed pull requests rejected in review, interviews you have to grind for, design docs that invite hard questions, and explaining an outage to management. One engineer said nobody progresses without risking looking stupid in meetings.
+
+His point still holds in one place. An interview is one bad day, a developer noted, while sales is that rejection every day. Another said what he calls embarrassment is mostly risk tolerance.
+
+My rule: get used to being wrong in front of peers early. One engineer in the thread ranks resilience to rejection among the best predictors of a long software career.
+
+Do engineers dodge embarrassment, or face it every week?
+
+Repost if this helps someone on your team.
+
+Follow Arthur Silva for practical takes on what engineers are talking about.
+
+Source: Avoiding embarrassment is getting expensive by Tornike Onoprishvili (tornikeo.com).
+
+#softwareengineering #careers #codereview
