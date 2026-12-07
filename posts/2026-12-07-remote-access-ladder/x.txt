@@ -1,0 +1,14 @@
+STRUCTURE: ladder
+QUOTE TARGET: TeamViewer's official account post announcing security bulletin TV-2026-1017, if one exists; otherwise post standalone
+IMAGES: slide_02.png, slide_01.png
+
+Locking down remote access: good, better, best.
+
+TeamViewer just patched a CVSS 10.0 chain that runs code on machines over the network. Patching is the floor.
+---
+Good: auto-update every client. An AI agent can diff the patch to find the bug.
+Better: accept known partners only. A compromised one still gets in.
+Best: no remote client running by default. Support gets slower.
+
+REPLY:
+https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Full breakdown in the carousel on Instagram/LinkedIn (@arxdsilva).

@@ -1,0 +1,26 @@
+{
+  "structure": "ladder",
+  "profile": {
+    "name": "arxdsilva",
+    "handle": "@arxdsilva",
+    "avatar": "assets/avatar.png",
+    "verified": false
+  },
+  "slides": [
+    {
+      "text": "**How to lock down remote-access tools: good, better, best.**\n\nTeamViewer just patched a bug chain that lets attackers run code over the network.\n\n**Patching is only the first level.**",
+      "panel": {
+        "big": "10.0",
+        "small": "CVSS score of the TeamViewer chain"
+      }
+    },
+    {
+      "text": "Unattended access is what attackers reach.\n\n**Which level is your team on? Save this.**",
+      "bullets": [
+        "Good: auto-update every client. AI agents can diff the patch fast.",
+        "Better: allow known partners only. A hacked one gets in.",
+        "Best: no client running by default. Support gets slower."
+      ]
+    }
+  ]
+}

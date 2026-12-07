@@ -1,0 +1,23 @@
+3 ways to lock down remote access, from good to best. Auto-update is only the first.
+
+#1 on HackerNews this morning: TeamViewer patched a bug chain, rated CVSS 10.0, that let attackers run code on machines over the network.
+
+To keep your remote-access tool from becoming the way in:
+
+1. Good: turn on automatic updates for every client, as TeamViewer recommends, but the gap between a patch and the first attacks keeps shrinking, and an AI agent can diff the update to find the bug, one developer pointed out.
+
+2. Better: accept connections only from partners who connected before, the stopgap TeamViewer switched on server-side, but a compromised partner still gets in.
+
+3. Best: keep no remote client running by default and uninstall the always-on host where nobody needs unattended access, but someone then has to start every support session by hand.
+
+My rule: unattended access only on machines where someone can say why it's there. Everywhere else, a one-time session that ends with the call (TeamViewer QuickSupport, Windows Quick Assist or Chrome Remote Desktop's one-time code).
+
+Which level is your team at?
+
+Repost if this helps someone on your team.
+
+Follow Arthur Silva for practical takes on what engineers are talking about.
+
+Source: Critical Vulnerability Chain in TeamViewer Clients by TeamViewer (teamviewer.com).
+
+#cybersecurity #devops #softwareengineering

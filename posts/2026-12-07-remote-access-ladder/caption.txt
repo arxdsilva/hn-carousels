@@ -1,0 +1,7 @@
+Your remote-access tool is only as safe as its least-updated machine.
+
+Which level is your team on, and what keeps you off the next one?
+
+Source: Critical Vulnerability Chain in TeamViewer Clients by TeamViewer (teamviewer.com).
+
+#cybersecurity #remoteaccess #patchmanagement #devops #softwareengineering

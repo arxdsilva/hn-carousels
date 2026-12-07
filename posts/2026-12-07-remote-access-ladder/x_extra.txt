@@ -1,0 +1,21 @@
+STRUCTURE: myth
+QUOTE TARGET: Mat Duggan's own post sharing "So all software is free as in money now?", if one exists; otherwise post standalone
+
+Myth: the moat in software was how hard it was to build.
+
+Mat Duggan argues the moat was trust, and incumbents gave it away one dark pattern at a time. Free AI-built Adobe rivals only made that visible.
+
+Difficulty or trust?
+
+REPLY:
+https://matduggan.com/so-all-software-is-free-as-in-money-now/
+===
+STRUCTURE: proof
+QUOTE TARGET: José Valim's or Dashbit's own post announcing Lynx, if one exists; otherwise post standalone
+
+José Valim's Lynx proves properties of real Erlang/Elixir code in Lean, not a model that can drift.
+
+Dashbit used it to check that Erlang's json roundtrips. One developer's split: you write the laws, LLMs write the proofs.
+
+REPLY:
+https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean
